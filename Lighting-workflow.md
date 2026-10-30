@@ -44,4 +44,4 @@ the whole result, so you can change the lighting again later.
 A render you stop (after its first 10 seconds) is kept. You can change the
 lighting meanwhile: the next **Calculate 3D** of the same picture asks
 whether to continue it, and it goes on where it was. See
-[unfinished renders](https://github.com/thr32423/mb3d-rs#good-to-know) in the README.
+[unfinished renders](https://github.com/thr32423/mb3d-rs#good-to-know-1) in the README.

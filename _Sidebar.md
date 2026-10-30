@@ -13,3 +13,20 @@
 - [Technical details](https://github.com/thr32423/mb3d-rs/blob/master/docs/TECHNICAL.md)
 - [All updates](https://github.com/thr32423/mb3d-rs/blob/master/docs/UPDATES.md)
 - [Downloads](https://github.com/thr32423/mb3d-rs/releases)
+
+<!-- languages:start -->
+**Languages**
+
+- [[English|Home]]
+- [[Deutsch|Home-de]]
+- [[Français|Home-fr]]
+- [[Italiano|Home-it]]
+- [[Nederlands|Home-nl]]
+- [[Polski|Home-pl]]
+- [[Kaszëbsczi|Home-csb]]
+- [[हिन्दी|Home-hi]]
+- [[日本語|Home-ja]]
+- [[한국어|Home-ko]]
+- [[简体中文|Home-zh-CN]]
+- [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
