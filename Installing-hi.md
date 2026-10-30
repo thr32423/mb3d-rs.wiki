@@ -1,5 +1,9 @@
 # इंस्टॉल करना
 
+<!-- languages:start -->
+[[English|Installing]] · [[Deutsch|Installing-de]] · [[Français|Installing-fr]] · [[Italiano|Installing-it]] · [[Nederlands|Installing-nl]] · [[Polski|Installing-pl]] · [[Kaszëbsczi|Installing-csb]] · **हिन्दी** · [[日本語|Installing-ja]] · [[한국어|Installing-ko]] · [[简体中文|Installing-zh-CN]] · [[繁體中文|Installing-zh-TW]]
+<!-- languages:end -->
+
 mb3d-rs को किसी इंस्टॉलेशन की ज़रूरत नहीं: अपने सिस्टम का आर्काइव
 [नवीनतम रिलीज़](https://github.com/thr32423/mb3d-rs/releases/latest) से डाउनलोड करें, उसे अनपैक करें और **Mandelbulb3D** शुरू करें।
 फ़ोल्डर की बनावट Mandelbulb3D इंस्टॉलेशन जैसी है, MB3D के

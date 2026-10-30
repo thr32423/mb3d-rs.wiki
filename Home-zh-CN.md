@@ -1,5 +1,9 @@
 # mb3d-rs wiki
 
+<!-- languages:start -->
+[[English|Home]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · [[हिन्दी|Home-hi]] · [[日本語|Home-ja]] · [[한국어|Home-ko]] · **简体中文** · [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
+
 *这是译文；以[英文页面](Home)为准。*
 
 mb3d-rs 是 Mandelbulb3D 的 Rust 移植版，这里是它的使用指南：分步讲解

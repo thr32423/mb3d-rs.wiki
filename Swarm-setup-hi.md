@@ -1,5 +1,9 @@
 # स्वार्म सेटअप
 
+<!-- languages:start -->
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Français|Swarm-setup-fr]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Kaszëbsczi|Swarm-setup-csb]] · **हिन्दी** · [[日本語|Swarm-setup-ja]] · [[한국어|Swarm-setup-ko]] · [[简体中文|Swarm-setup-zh-CN]] · [[繁體中文|Swarm-setup-zh-TW]]
+<!-- languages:end -->
+
 कई कंप्यूटर एक साझा फ़ोल्डर के ज़रिए मिलकर एक चित्र, एनिमेशन या बैच रेंडर करते हैं।
 प्रोग्राम कोई नेटवर्क कनेक्शन नहीं खोलता: साझा करने का काम फ़ोल्डर करता है।
 README में सिंहावलोकन:

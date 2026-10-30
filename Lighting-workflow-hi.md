@@ -1,5 +1,9 @@
 # प्रकाश व्यवस्था का कार्यप्रवाह
 
+<!-- languages:start -->
+[[English|Lighting-workflow]] · [[Deutsch|Lighting-workflow-de]] · [[Français|Lighting-workflow-fr]] · [[Italiano|Lighting-workflow-it]] · [[Nederlands|Lighting-workflow-nl]] · [[Polski|Lighting-workflow-pl]] · [[Kaszëbsczi|Lighting-workflow-csb]] · **हिन्दी** · [[日本語|Lighting-workflow-ja]] · [[한국어|Lighting-workflow-ko]] · [[简体中文|Lighting-workflow-zh-CN]] · [[繁體中文|Lighting-workflow-zh-TW]]
+<!-- languages:end -->
+
 काम करने का एक अच्छा तरीक़ा: पहले चित्र को सादा रेंडर करें, फिर प्रकाश व्यवस्था आज़माएँ,
 और धीमे हिस्से अंत में जोड़ें।
 

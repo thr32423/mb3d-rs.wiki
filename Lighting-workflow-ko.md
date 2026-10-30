@@ -1,5 +1,9 @@
 # 조명 작업 흐름
 
+<!-- languages:start -->
+[[English|Lighting-workflow]] · [[Deutsch|Lighting-workflow-de]] · [[Français|Lighting-workflow-fr]] · [[Italiano|Lighting-workflow-it]] · [[Nederlands|Lighting-workflow-nl]] · [[Polski|Lighting-workflow-pl]] · [[Kaszëbsczi|Lighting-workflow-csb]] · [[हिन्दी|Lighting-workflow-hi]] · [[日本語|Lighting-workflow-ja]] · **한국어** · [[简体中文|Lighting-workflow-zh-CN]] · [[繁體中文|Lighting-workflow-zh-TW]]
+<!-- languages:end -->
+
 좋은 작업 방법: 먼저 그림을 기본으로 렌더링한 다음 조명을 시험해 보고, 느린 부분은
 마지막에 더합니다.
 

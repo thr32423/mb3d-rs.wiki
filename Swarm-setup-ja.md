@@ -1,5 +1,9 @@
 # スウォームの設定
 
+<!-- languages:start -->
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Français|Swarm-setup-fr]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Kaszëbsczi|Swarm-setup-csb]] · [[हिन्दी|Swarm-setup-hi]] · **日本語** · [[한국어|Swarm-setup-ko]] · [[简体中文|Swarm-setup-zh-CN]] · [[繁體中文|Swarm-setup-zh-TW]]
+<!-- languages:end -->
+
 複数のコンピュータが、共有フォルダを通して 1 枚の画像、アニメーション、バッチ処理を一緒にレンダリングします。プログラムはネットワーク接続を開きません。共有はフォルダが担います。README の概要：
 [複数のコンピュータでのレンダリング](https://github.com/thr32423/mb3d-rs/blob/master/docs/i18n/README.ja.md#rendering-on-several-computers-the-swarm)。
 

@@ -1,5 +1,9 @@
 # mb3d-rs 위키
 
+<!-- languages:start -->
+[[English|Home]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · [[हिन्दी|Home-hi]] · [[日本語|Home-ja]] · **한국어** · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
+
 *이 페이지는 번역본입니다. 기준이 되는 문서는 [영어 페이지](Home)입니다.*
 
 Mandelbulb3D의 Rust 이식판인 mb3d-rs의 사용 안내서입니다. [README](https://github.com/thr32423/mb3d-rs/blob/master/docs/i18n/README.ko.md)에서 간단히만

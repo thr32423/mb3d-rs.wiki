@@ -1,5 +1,9 @@
 # mb3d-rs wiki
 
+<!-- languages:start -->
+[[English|Home]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · [[हिन्दी|Home-hi]] · **日本語** · [[한국어|Home-ko]] · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
+
 *これは翻訳です。基準となるのは[英語のページ](Home)です。*
 
 Mandelbulb3D の Rust 移植版 mb3d-rs を使うためのガイドです。[README](https://github.com/thr32423/mb3d-rs/blob/master/docs/i18n/README.ja.md) では簡単にしか触れていないことを、手順を追って説明します。README は概要（どんなプログラムか、ダウンロード、新機能、速度）です。技術的な詳細は

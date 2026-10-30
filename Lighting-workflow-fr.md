@@ -1,5 +1,9 @@
 # Méthode de travail pour l'éclairage
 
+<!-- languages:start -->
+[[English|Lighting-workflow]] · [[Deutsch|Lighting-workflow-de]] · **Français** · [[Italiano|Lighting-workflow-it]] · [[Nederlands|Lighting-workflow-nl]] · [[Polski|Lighting-workflow-pl]] · [[Kaszëbsczi|Lighting-workflow-csb]] · [[हिन्दी|Lighting-workflow-hi]] · [[日本語|Lighting-workflow-ja]] · [[한국어|Lighting-workflow-ko]] · [[简体中文|Lighting-workflow-zh-CN]] · [[繁體中文|Lighting-workflow-zh-TW]]
+<!-- languages:end -->
+
 Une bonne façon de travailler : rendre l'image simplement, puis essayer
 l'éclairage, et ajouter les parties lentes à la fin.
 

@@ -1,5 +1,9 @@
 # mb3d-rs विकी
 
+<!-- languages:start -->
+[[English|Home]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · **हिन्दी** · [[日本語|Home-ja]] · [[한국어|Home-ko]] · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
+
 *यह एक अनुवाद है; [अंग्रेज़ी पेज](Home) ही मानक हैं।*
 
 mb3d-rs, यानी Mandelbulb3D के Rust पोर्ट, के उपयोग के लिए गाइड: क़दम-दर-क़दम, उन

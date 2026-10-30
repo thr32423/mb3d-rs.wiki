@@ -1,5 +1,9 @@
 # Werkwijze voor de belichting
 
+<!-- languages:start -->
+[[English|Lighting-workflow]] · [[Deutsch|Lighting-workflow-de]] · [[Français|Lighting-workflow-fr]] · [[Italiano|Lighting-workflow-it]] · **Nederlands** · [[Polski|Lighting-workflow-pl]] · [[Kaszëbsczi|Lighting-workflow-csb]] · [[हिन्दी|Lighting-workflow-hi]] · [[日本語|Lighting-workflow-ja]] · [[한국어|Lighting-workflow-ko]] · [[简体中文|Lighting-workflow-zh-CN]] · [[繁體中文|Lighting-workflow-zh-TW]]
+<!-- languages:end -->
+
 Een goede manier van werken: render de afbeelding eerst zonder extra's, probeer dan de belichting
 uit, en voeg de trage onderdelen pas aan het eind toe.
 

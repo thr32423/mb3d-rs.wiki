@@ -1,5 +1,9 @@
 # 安装
 
+<!-- languages:start -->
+[[English|Installing]] · [[Deutsch|Installing-de]] · [[Français|Installing-fr]] · [[Italiano|Installing-it]] · [[Nederlands|Installing-nl]] · [[Polski|Installing-pl]] · [[Kaszëbsczi|Installing-csb]] · [[हिन्दी|Installing-hi]] · [[日本語|Installing-ja]] · [[한국어|Installing-ko]] · **简体中文** · [[繁體中文|Installing-zh-TW]]
+<!-- languages:end -->
+
 mb3d-rs 无需安装：从
 [最新版本](https://github.com/thr32423/mb3d-rs/releases/latest)下载适合您系统的压缩包，解压后启动 **Mandelbulb3D**。文件夹的结构与 Mandelbulb3D 的安装目录相同，带有 MB3D 的公式、贴图和 80 个示例参数文件。
 

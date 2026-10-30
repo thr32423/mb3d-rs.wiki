@@ -1,5 +1,9 @@
 # 光照工作流程
 
+<!-- languages:start -->
+[[English|Lighting-workflow]] · [[Deutsch|Lighting-workflow-de]] · [[Français|Lighting-workflow-fr]] · [[Italiano|Lighting-workflow-it]] · [[Nederlands|Lighting-workflow-nl]] · [[Polski|Lighting-workflow-pl]] · [[Kaszëbsczi|Lighting-workflow-csb]] · [[हिन्दी|Lighting-workflow-hi]] · [[日本語|Lighting-workflow-ja]] · [[한국어|Lighting-workflow-ko]] · **简体中文** · [[繁體中文|Lighting-workflow-zh-TW]]
+<!-- languages:end -->
+
 一种好的工作方法：先对图片做普通渲染，然后尝试光照，最后再加上耗时的部分。
 
 ## 1. 渲染

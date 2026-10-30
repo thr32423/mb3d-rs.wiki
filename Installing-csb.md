@@ -1,5 +1,9 @@
 # Instalacjô
 
+<!-- languages:start -->
+[[English|Installing]] · [[Deutsch|Installing-de]] · [[Français|Installing-fr]] · [[Italiano|Installing-it]] · [[Nederlands|Installing-nl]] · [[Polski|Installing-pl]] · **Kaszëbsczi** · [[हिन्दी|Installing-hi]] · [[日本語|Installing-ja]] · [[한국어|Installing-ko]] · [[简体中文|Installing-zh-CN]] · [[繁體中文|Installing-zh-TW]]
+<!-- languages:end -->
+
 mb3d-rs nie brëkùje instalacje: zladëjë archiwùm dlô swòjégò systemù z
 [nôwnowszégò wëdaniô](https://github.com/thr32423/mb3d-rs/releases/latest), rozpakùjë gò ë zrëszë **Mandelbulb3D**.
 Katalog je ùłożony jak instalacjô Mandelbulb3D, z fòrmùłama ë mapama

@@ -1,5 +1,9 @@
 # トラブルシューティングと FAQ
 
+<!-- languages:start -->
+[[English|Troubleshooting-and-FAQ]] · [[Deutsch|Troubleshooting-and-FAQ-de]] · [[Français|Troubleshooting-and-FAQ-fr]] · [[Italiano|Troubleshooting-and-FAQ-it]] · [[Nederlands|Troubleshooting-and-FAQ-nl]] · [[Polski|Troubleshooting-and-FAQ-pl]] · [[Kaszëbsczi|Troubleshooting-and-FAQ-csb]] · [[हिन्दी|Troubleshooting-and-FAQ-hi]] · **日本語** · [[한국어|Troubleshooting-and-FAQ-ko]] · [[简体中文|Troubleshooting-and-FAQ-zh-CN]] · [[繁體中文|Troubleshooting-and-FAQ-zh-TW]]
+<!-- languages:end -->
+
 ## 新しい数式での最初のレンダリングが遅い
 
 その数式用のグラフィックカードのシェーダーは、最初のレンダリングでコンパイルされます。行には残り時間とともに *シェーダーをコンパイル中* と表示され、その間はプロセッサがレンダリングします。同じ数式での以降のレンダリングはすぐに始まります（ドライバーがコンパイル済みのシェーダーを保持します）。

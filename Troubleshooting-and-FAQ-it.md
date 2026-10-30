@@ -1,5 +1,9 @@
 # Risoluzione dei problemi e FAQ
 
+<!-- languages:start -->
+[[English|Troubleshooting-and-FAQ]] · [[Deutsch|Troubleshooting-and-FAQ-de]] · [[Français|Troubleshooting-and-FAQ-fr]] · **Italiano** · [[Nederlands|Troubleshooting-and-FAQ-nl]] · [[Polski|Troubleshooting-and-FAQ-pl]] · [[Kaszëbsczi|Troubleshooting-and-FAQ-csb]] · [[हिन्दी|Troubleshooting-and-FAQ-hi]] · [[日本語|Troubleshooting-and-FAQ-ja]] · [[한국어|Troubleshooting-and-FAQ-ko]] · [[简体中文|Troubleshooting-and-FAQ-zh-CN]] · [[繁體中文|Troubleshooting-and-FAQ-zh-TW]]
+<!-- languages:end -->
+
 ## Il primo render con nuove formule è lento
 
 Gli shader della scheda grafica per quelle formule vengono compilati al primo

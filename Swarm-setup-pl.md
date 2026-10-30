@@ -1,5 +1,9 @@
 # Konfiguracja roju
 
+<!-- languages:start -->
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Français|Swarm-setup-fr]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · **Polski** · [[Kaszëbsczi|Swarm-setup-csb]] · [[हिन्दी|Swarm-setup-hi]] · [[日本語|Swarm-setup-ja]] · [[한국어|Swarm-setup-ko]] · [[简体中文|Swarm-setup-zh-CN]] · [[繁體中文|Swarm-setup-zh-TW]]
+<!-- languages:end -->
+
 Kilka komputerów renderuje razem jeden obraz, animację lub zadanie wsadowe
 przez wspólny folder. Program nie otwiera żadnego połączenia sieciowego:
 dzieleniem zajmuje się folder. Przegląd w README:

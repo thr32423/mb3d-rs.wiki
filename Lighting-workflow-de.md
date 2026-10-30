@@ -1,5 +1,9 @@
 # Arbeitsablauf Beleuchtung
 
+<!-- languages:start -->
+[[English|Lighting-workflow]] · **Deutsch** · [[Français|Lighting-workflow-fr]] · [[Italiano|Lighting-workflow-it]] · [[Nederlands|Lighting-workflow-nl]] · [[Polski|Lighting-workflow-pl]] · [[Kaszëbsczi|Lighting-workflow-csb]] · [[हिन्दी|Lighting-workflow-hi]] · [[日本語|Lighting-workflow-ja]] · [[한국어|Lighting-workflow-ko]] · [[简体中文|Lighting-workflow-zh-CN]] · [[繁體中文|Lighting-workflow-zh-TW]]
+<!-- languages:end -->
+
 Eine gute Arbeitsweise: das Bild schlicht rendern, dann die Beleuchtung
 ausprobieren und die langsamen Teile am Ende hinzufügen.
 

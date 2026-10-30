@@ -1,5 +1,9 @@
 # Dépannage et FAQ
 
+<!-- languages:start -->
+[[English|Troubleshooting-and-FAQ]] · [[Deutsch|Troubleshooting-and-FAQ-de]] · **Français** · [[Italiano|Troubleshooting-and-FAQ-it]] · [[Nederlands|Troubleshooting-and-FAQ-nl]] · [[Polski|Troubleshooting-and-FAQ-pl]] · [[Kaszëbsczi|Troubleshooting-and-FAQ-csb]] · [[हिन्दी|Troubleshooting-and-FAQ-hi]] · [[日本語|Troubleshooting-and-FAQ-ja]] · [[한국어|Troubleshooting-and-FAQ-ko]] · [[简体中文|Troubleshooting-and-FAQ-zh-CN]] · [[繁體中文|Troubleshooting-and-FAQ-zh-TW]]
+<!-- languages:end -->
+
 ## Le premier rendu avec de nouvelles formules est lent
 
 Les shaders de la carte graphique pour ces formules sont compilés lors du

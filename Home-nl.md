@@ -1,5 +1,9 @@
 # mb3d-rs wiki
 
+<!-- languages:start -->
+[[English|Home]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · **Nederlands** · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · [[हिन्दी|Home-hi]] · [[日本語|Home-ja]] · [[한국어|Home-ko]] · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
+
 *Dit is een vertaling; de [Engelse pagina's](Home) zijn de referentie.*
 
 Handleidingen voor het gebruik van mb3d-rs, de Rust-port van Mandelbulb3D: stap voor stap, voor

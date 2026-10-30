@@ -1,5 +1,9 @@
 # Installation
 
+<!-- languages:start -->
+[[English|Installing]] · [[Deutsch|Installing-de]] · **Français** · [[Italiano|Installing-it]] · [[Nederlands|Installing-nl]] · [[Polski|Installing-pl]] · [[Kaszëbsczi|Installing-csb]] · [[हिन्दी|Installing-hi]] · [[日本語|Installing-ja]] · [[한국어|Installing-ko]] · [[简体中文|Installing-zh-CN]] · [[繁體中文|Installing-zh-TW]]
+<!-- languages:end -->
+
 mb3d-rs ne demande aucune installation : téléchargez l'archive pour votre
 système depuis la [dernière version](https://github.com/thr32423/mb3d-rs/releases/latest), décompressez-la et lancez **Mandelbulb3D**.
 Le dossier est organisé comme une installation de Mandelbulb3D, avec les

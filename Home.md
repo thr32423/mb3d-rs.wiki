@@ -1,5 +1,9 @@
 # mb3d-rs wiki
 
+<!-- languages:start -->
+**English** · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · [[हिन्दी|Home-hi]] · [[日本語|Home-ja]] · [[한국어|Home-ko]] · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
+<!-- languages:end -->
+
 Guides for using mb3d-rs, the Rust port of Mandelbulb3D: step by step, for
 things the [README](https://github.com/thr32423/mb3d-rs#readme) only touches on. The README is the overview
 (what it is, downloads, what is new, speed); the technical details are in

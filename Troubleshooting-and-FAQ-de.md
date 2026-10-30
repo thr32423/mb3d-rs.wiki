@@ -1,5 +1,9 @@
 # Fehlerbehebung und FAQ
 
+<!-- languages:start -->
+[[English|Troubleshooting-and-FAQ]] · **Deutsch** · [[Français|Troubleshooting-and-FAQ-fr]] · [[Italiano|Troubleshooting-and-FAQ-it]] · [[Nederlands|Troubleshooting-and-FAQ-nl]] · [[Polski|Troubleshooting-and-FAQ-pl]] · [[Kaszëbsczi|Troubleshooting-and-FAQ-csb]] · [[हिन्दी|Troubleshooting-and-FAQ-hi]] · [[日本語|Troubleshooting-and-FAQ-ja]] · [[한국어|Troubleshooting-and-FAQ-ko]] · [[简体中文|Troubleshooting-and-FAQ-zh-CN]] · [[繁體中文|Troubleshooting-and-FAQ-zh-TW]]
+<!-- languages:end -->
+
 ## Das erste Rendering mit neuen Formeln ist langsam
 
 Die Shader der Grafikkarte für diese Formeln werden beim ersten Rendering

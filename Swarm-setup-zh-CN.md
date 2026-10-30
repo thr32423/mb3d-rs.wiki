@@ -1,5 +1,9 @@
 # 集群设置
 
+<!-- languages:start -->
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Français|Swarm-setup-fr]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Kaszëbsczi|Swarm-setup-csb]] · [[हिन्दी|Swarm-setup-hi]] · [[日本語|Swarm-setup-ja]] · [[한국어|Swarm-setup-ko]] · **简体中文** · [[繁體中文|Swarm-setup-zh-TW]]
+<!-- languages:end -->
+
 多台计算机通过一个共享文件夹一起渲染一张图片、一段动画或一个批处理。程序不打开任何网络连接：共享由文件夹完成。
 README 中的概览：
 [在多台计算机上渲染](https://github.com/thr32423/mb3d-rs/blob/master/docs/i18n/README.zh-CN.md#rendering-on-several-computers-the-swarm)。

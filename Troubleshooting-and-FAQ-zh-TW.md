@@ -1,5 +1,9 @@
 # 疑難排解與常見問題
 
+<!-- languages:start -->
+[[English|Troubleshooting-and-FAQ]] · [[Deutsch|Troubleshooting-and-FAQ-de]] · [[Français|Troubleshooting-and-FAQ-fr]] · [[Italiano|Troubleshooting-and-FAQ-it]] · [[Nederlands|Troubleshooting-and-FAQ-nl]] · [[Polski|Troubleshooting-and-FAQ-pl]] · [[Kaszëbsczi|Troubleshooting-and-FAQ-csb]] · [[हिन्दी|Troubleshooting-and-FAQ-hi]] · [[日本語|Troubleshooting-and-FAQ-ja]] · [[한국어|Troubleshooting-and-FAQ-ko]] · [[简体中文|Troubleshooting-and-FAQ-zh-CN]] · **繁體中文**
+<!-- languages:end -->
+
 ## 使用新公式的第一次渲染很慢
 
 這些公式的顯示卡著色器會在第一次渲染時編譯；那一行會顯示*正在編譯著色器*以及剩餘時間，這段期間由處理器渲染。之後使用相同公式的渲染會立刻開始（驅動程式會保留編譯好的著色器）。

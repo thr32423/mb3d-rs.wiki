@@ -1,5 +1,9 @@
 # 스웜 설정
 
+<!-- languages:start -->
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Français|Swarm-setup-fr]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Kaszëbsczi|Swarm-setup-csb]] · [[हिन्दी|Swarm-setup-hi]] · [[日本語|Swarm-setup-ja]] · **한국어** · [[简体中文|Swarm-setup-zh-CN]] · [[繁體中文|Swarm-setup-zh-TW]]
+<!-- languages:end -->
+
 여러 컴퓨터가 공유 폴더를 통해 그림, 애니메이션, 일괄 처리 하나를 함께
 렌더링합니다. 프로그램은 네트워크 연결을 열지 않으며, 공유는 폴더가 담당합니다.
 README의 개요:

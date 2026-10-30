@@ -1,5 +1,9 @@
 # Mise en place de l'essaim
 
+<!-- languages:start -->
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · **Français** · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Kaszëbsczi|Swarm-setup-csb]] · [[हिन्दी|Swarm-setup-hi]] · [[日本語|Swarm-setup-ja]] · [[한국어|Swarm-setup-ko]] · [[简体中文|Swarm-setup-zh-CN]] · [[繁體中文|Swarm-setup-zh-TW]]
+<!-- languages:end -->
+
 Plusieurs ordinateurs calculent ensemble une image, une animation ou un lot
 via un dossier partagé. Le programme n'ouvre aucune connexion réseau : c'est
 le dossier qui assure le partage. Vue d'ensemble dans le README :

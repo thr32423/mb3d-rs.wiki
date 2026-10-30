@@ -1,5 +1,9 @@
 # インストール
 
+<!-- languages:start -->
+[[English|Installing]] · [[Deutsch|Installing-de]] · [[Français|Installing-fr]] · [[Italiano|Installing-it]] · [[Nederlands|Installing-nl]] · [[Polski|Installing-pl]] · [[Kaszëbsczi|Installing-csb]] · [[हिन्दी|Installing-hi]] · **日本語** · [[한국어|Installing-ko]] · [[简体中文|Installing-zh-CN]] · [[繁體中文|Installing-zh-TW]]
+<!-- languages:end -->
+
 mb3d-rs はインストール不要です。[最新リリース](https://github.com/thr32423/mb3d-rs/releases/latest)からお使いのシステム用のアーカイブをダウンロードし、展開して **Mandelbulb3D** を起動します。フォルダは Mandelbulb3D のインストールと同じ構成で、MB3D の数式、マップ、
 80 個のサンプルパラメータファイルが入っています。
 

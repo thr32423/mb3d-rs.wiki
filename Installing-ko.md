@@ -1,5 +1,9 @@
 # 설치
 
+<!-- languages:start -->
+[[English|Installing]] · [[Deutsch|Installing-de]] · [[Français|Installing-fr]] · [[Italiano|Installing-it]] · [[Nederlands|Installing-nl]] · [[Polski|Installing-pl]] · [[Kaszëbsczi|Installing-csb]] · [[हिन्दी|Installing-hi]] · [[日本語|Installing-ja]] · **한국어** · [[简体中文|Installing-zh-CN]] · [[繁體中文|Installing-zh-TW]]
+<!-- languages:end -->
+
 mb3d-rs는 설치가 필요 없습니다.
 [최신 릴리스](https://github.com/thr32423/mb3d-rs/releases/latest)에서 시스템에 맞는 압축 파일을 다운로드하고, 압축을 푼 뒤 **Mandelbulb3D**를 실행하십시오.
 폴더는 Mandelbulb3D 설치 폴더처럼 구성되어 있으며, MB3D의 공식, 맵, 예제 파라미터

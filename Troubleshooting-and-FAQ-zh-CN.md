@@ -1,5 +1,9 @@
 # 故障排除与常见问题
 
+<!-- languages:start -->
+[[English|Troubleshooting-and-FAQ]] · [[Deutsch|Troubleshooting-and-FAQ-de]] · [[Français|Troubleshooting-and-FAQ-fr]] · [[Italiano|Troubleshooting-and-FAQ-it]] · [[Nederlands|Troubleshooting-and-FAQ-nl]] · [[Polski|Troubleshooting-and-FAQ-pl]] · [[Kaszëbsczi|Troubleshooting-and-FAQ-csb]] · [[हिन्दी|Troubleshooting-and-FAQ-hi]] · [[日本語|Troubleshooting-and-FAQ-ja]] · [[한국어|Troubleshooting-and-FAQ-ko]] · **简体中文** · [[繁體中文|Troubleshooting-and-FAQ-zh-TW]]
+<!-- languages:end -->
+
 ## 使用新公式的第一次渲染很慢
 
 这些公式的显卡着色器会在第一次渲染时编译；状态行会显示*正在编译着色器*和剩余时间，在此期间由处理器渲染。之后使用相同公式的渲染会立即开始（驱动会保留编译好的着色器）。
