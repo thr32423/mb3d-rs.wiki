@@ -1,7 +1,7 @@
 # 集群设置
 
 <!-- languages:start -->
-[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Français|Swarm-setup-fr]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Kaszëbsczi|Swarm-setup-csb]] · [[हिन्दी|Swarm-setup-hi]] · [[日本語|Swarm-setup-ja]] · [[한국어|Swarm-setup-ko]] · **简体中文** · [[繁體中文|Swarm-setup-zh-TW]]
+[[English|Swarm-setup]] · [[Deutsch|Swarm-setup-de]] · [[Español|Swarm-setup-es]] · [[Français|Swarm-setup-fr]] · [[Bahasa Indonesia|Swarm-setup-id]] · [[Italiano|Swarm-setup-it]] · [[Nederlands|Swarm-setup-nl]] · [[Polski|Swarm-setup-pl]] · [[Português|Swarm-setup-pt]] · [[Kaszëbsczi|Swarm-setup-csb]] · [[العربية|Swarm-setup-ar]] · [[اردو|Swarm-setup-ur]] · [[हिन्दी|Swarm-setup-hi]] · [[日本語|Swarm-setup-ja]] · [[한국어|Swarm-setup-ko]] · **简体中文** · [[繁體中文|Swarm-setup-zh-TW]]
 <!-- languages:end -->
 
 多台计算机通过一个共享文件夹一起渲染一张图片、一段动画或一个批处理。程序不打开任何网络连接：共享由文件夹完成。

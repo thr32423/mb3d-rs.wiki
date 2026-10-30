@@ -1,7 +1,7 @@
 # mb3d-rs wiki
 
 <!-- languages:start -->
-[[English|Home]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Kaszëbsczi|Home-csb]] · [[हिन्दी|Home-hi]] · **日本語** · [[한국어|Home-ko]] · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
+[[English|Home]] · [[Deutsch|Home-de]] · [[Español|Home-es]] · [[Français|Home-fr]] · [[Bahasa Indonesia|Home-id]] · [[Italiano|Home-it]] · [[Nederlands|Home-nl]] · [[Polski|Home-pl]] · [[Português|Home-pt]] · [[Kaszëbsczi|Home-csb]] · [[العربية|Home-ar]] · [[اردو|Home-ur]] · [[हिन्दी|Home-hi]] · **日本語** · [[한국어|Home-ko]] · [[简体中文|Home-zh-CN]] · [[繁體中文|Home-zh-TW]]
 <!-- languages:end -->
 
 *これは翻訳です。基準となるのは[英語のページ](Home)です。*
